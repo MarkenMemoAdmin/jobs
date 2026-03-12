@@ -1,0 +1,18 @@
+{
+  "publisher": {
+    "name": "MarkenMemo",
+    "url": "https://github.com/MarkenMemoAdmin"
+  },
+  "jobs": [
+    {
+      "id": "markenmemo-brand-growth-001",
+      "title": "Freelance Brand Growth Specialist",
+      "description": "## About MarkenMemo\n\nMarkenMemo is a startup based in Vienna looking to grow its brand presence and reach new audiences.\n\n## What We're Looking For\n\nWe're looking for a creative and driven **Freelance Brand Growth Specialist** who can take our brand to the next level.\n\n## Your Responsibilities\n\n- Develop and execute brand growth strategies\n- Manage and grow our social media presence\n- Create compelling content that resonates with our target audience\n- Identify and pursue partnership and collaboration opportunities\n- Track and report on key brand metrics\n- Bring fresh ideas and a startup mindset\n\n## Requirements\n\n- Proven experience growing brands, ideally for startups\n- Strong understanding of digital marketing channels\n- Creative thinker with a data-driven approach\n- Self-motivated and able to work independently\n- Excellent communication skills\n\n## What We Offer\n\n- Fully remote, flexible work arrangement\n- Opportunity to shape the brand from the ground up\n- Competitive freelance rate — we are open to your offer\n\n## How to Apply\n\nOpen a GitHub Issue on this repository with your portfolio, proposal, and rate.",
+      "location": "Vienna, Austria",
+      "type": "freelance",
+      "remote": true,
+      "salary": "Open to offer",
+      "tags": ["marketing", "grow brands", "startup", "branding", "social media", "freelance"]
+    }
+  ]
+}
